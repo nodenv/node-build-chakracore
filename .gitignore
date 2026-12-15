@@ -1,0 +1,5 @@
+/node_modules
+/package*/
+/tmp
+
+/nodenv-node-build-chakracore-*.tgz
